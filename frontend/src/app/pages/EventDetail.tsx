@@ -178,7 +178,7 @@ const handleAttendance = async () => {
   const { data: updated, error } = await supabase
   .from("registrations")
   .update({ attended: true })
-  .eq("id", regData.id)   // ✅ FIX HERE
+  .eq("id", regData.id)   
   .select();
     console.log("UPDATED:", updated);
 console.log("ERROR:", error);
